@@ -1,0 +1,19 @@
+{
+  "name": "poc-blnk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "POC Node.js pour Blnk Finance",
+  "type": "module",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "app:seed": "node src/ecommerce/app.js seed",
+    "app:catalog": "node src/ecommerce/app.js catalog",
+    "app:topup": "node src/ecommerce/app.js topup",
+    "app:checkout": "node src/ecommerce/app.js checkout",
+    "app:refund": "node src/ecommerce/app.js refund",
+    "app:report": "node src/ecommerce/app.js report"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

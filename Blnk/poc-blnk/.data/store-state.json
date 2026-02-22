@@ -1,0 +1,73 @@
+{
+  "business": {
+    "name": "BLNK Shop",
+    "currency": "XOF",
+    "precision": 100,
+    "feePercent": 5
+  },
+  "ledger": "ldg_2e82f63e-db13-46db-a095-9608a195851e",
+  "identities": {
+    "platform": "idt_fda04734-6562-49dc-85b6-ae8082379c54",
+    "seller": "idt_0575309f-41ff-42dd-be40-7487e1415d1e",
+    "customer": "idt_b9a74bab-4e16-40bb-801b-6bcbd91929c1"
+  },
+  "balances": {
+    "platform": "bln_38f4fa9d-a409-401d-98cf-3c0d006e4ac4",
+    "seller": "bln_19969597-345c-4f8a-a066-69459733765f",
+    "customer": "bln_d2e9f98c-b2ed-4322-9133-8b91632bfa6c"
+  },
+  "orders": [
+    {
+      "orderId": "ord-1771765415148",
+      "sku": "TSHIRT-001",
+      "productName": "T-Shirt Basic",
+      "quantity": 2,
+      "totalXof": 10000,
+      "platformFeeXof": 500,
+      "sellerPayoutXof": 9500,
+      "checkoutTransactionId": "txn_44a5c79a-01b3-4d91-8095-81455daef663",
+      "sellerPayoutTransactionId": "txn_0451f3dc-3935-43dd-b464-9b89feb7b45d",
+      "status": "REFUNDED",
+      "createdAt": "2026-02-22T13:03:35.148Z",
+      "refundedAt": "2026-02-22T13:03:36.958Z",
+      "refundTransactions": {
+        "reversePayoutTransactionId": "txn_5fe175f8-135e-476a-b5f4-25adfe35c0b1",
+        "customerRefundTransactionId": "txn_956ac1f6-d2b3-4aeb-b9d9-b111c4802ee8"
+      }
+    }
+  ],
+  "transactions": [
+    {
+      "type": "topup",
+      "transactionId": "txn_6591cc2d-82f2-4274-b440-53884e2f000b",
+      "amountXof": 50000,
+      "createdAt": "2026-02-22T13:03:33.391Z"
+    },
+    {
+      "type": "checkout",
+      "transactionId": "txn_44a5c79a-01b3-4d91-8095-81455daef663",
+      "amountXof": 10000,
+      "createdAt": "2026-02-22T13:03:35.150Z"
+    },
+    {
+      "type": "seller_payout",
+      "transactionId": "txn_0451f3dc-3935-43dd-b464-9b89feb7b45d",
+      "amountXof": 9500,
+      "createdAt": "2026-02-22T13:03:35.150Z"
+    },
+    {
+      "type": "refund_reverse_payout",
+      "transactionId": "txn_5fe175f8-135e-476a-b5f4-25adfe35c0b1",
+      "amountXof": 9500,
+      "orderId": "ord-1771765415148",
+      "createdAt": "2026-02-22T13:03:36.960Z"
+    },
+    {
+      "type": "refund_customer",
+      "transactionId": "txn_956ac1f6-d2b3-4aeb-b9d9-b111c4802ee8",
+      "amountXof": 10000,
+      "orderId": "ord-1771765415148",
+      "createdAt": "2026-02-22T13:03:36.960Z"
+    }
+  ]
+}
